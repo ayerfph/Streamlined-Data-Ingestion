@@ -1,0 +1,11 @@
+{
+  "columns": ["id", "name", "category", "price", "stock", "rating", "brand", "release_date", "available"],
+  "index": [0, 1, 2, 3, 4],
+  "data": [
+    [101, "Laptop Pro 15", "Electronics", 1299.99, 45, 4.5, "TechCorp", "2023-03-15", true],
+    [102, "Wireless Headphones", "Audio", 199.99, 120, 4.2, "SoundMax", "2023-01-20", true],
+    [103, "Smart Watch", "Wearables", 299.99, 0, 4.7, "FitTech", "2023-06-10", false],
+    [104, "Gaming Mouse", "Accessories", 79.99, 200, 4.3, "GameGear", "2022-11-05", true],
+    [105, "4K Monitor", "Electronics", 599.99, 25, 4.6, "DisplayPro", "2023-02-28", true]
+  ]
+}

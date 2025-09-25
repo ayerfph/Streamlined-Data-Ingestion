@@ -1,0 +1,128 @@
+{
+  "businesses": [
+    {
+      "id": "business_001",
+      "name": "Tech Solutions Inc",
+      "category": "technology",
+      "location": {
+        "address": "123 Main Street",
+        "city": "San Francisco",
+        "state": "CA",
+        "zipcode": "94105",
+        "coordinates": {
+          "latitude": 37.7749,
+          "longitude": -122.4194
+        }
+      },
+      "employees": [
+        {
+          "employee_id": 101,
+          "name": "John Doe",
+          "position": "Software Engineer",
+          "salary": 95000,
+          "hire_date": "2023-01-15",
+          "skills": ["Python", "JavaScript", "SQL"],
+          "performance": {
+            "rating": 4.5,
+            "reviews": [
+              {"year": 2023, "score": 4.2, "comments": "Excellent work"},
+              {"year": 2024, "score": 4.8, "comments": "Outstanding performance"}
+            ]
+          }
+        },
+        {
+          "employee_id": 102,
+          "name": "Jane Smith",
+          "position": "Data Analyst",
+          "salary": 78000,
+          "hire_date": "2022-03-20",
+          "skills": ["Python", "R", "Tableau", "SQL"],
+          "performance": {
+            "rating": 4.3,
+            "reviews": [
+              {"year": 2023, "score": 4.1, "comments": "Good analytical skills"},
+              {"year": 2024, "score": 4.5, "comments": "Improved significantly"}
+            ]
+          }
+        }
+      ],
+      "financial_data": {
+        "revenue": 2500000,
+        "expenses": 1800000,
+        "quarterly_results": [
+          {"quarter": "Q1", "revenue": 600000, "profit": 150000},
+          {"quarter": "Q2", "revenue": 650000, "profit": 180000},
+          {"quarter": "Q3", "revenue": 620000, "profit": 165000},
+          {"quarter": "Q4", "revenue": 630000, "profit": 205000}
+        ]
+      }
+    },
+    {
+      "id": "business_002",
+      "name": "Green Energy Corp",
+      "category": "energy",
+      "location": {
+        "address": "456 Oak Avenue",
+        "city": "Austin",
+        "state": "TX",
+        "zipcode": "73301",
+        "coordinates": {
+          "latitude": 30.2672,
+          "longitude": -97.7431
+        }
+      },
+      "employees": [
+        {
+          "employee_id": 201,
+          "name": "Mike Johnson",
+          "position": "Project Manager",
+          "salary": 89000,
+          "hire_date": "2021-06-10",
+          "skills": ["Project Management", "Renewable Energy", "Leadership"],
+          "performance": {
+            "rating": 4.7,
+            "reviews": [
+              {"year": 2023, "score": 4.6, "comments": "Great leadership"},
+              {"year": 2024, "score": 4.8, "comments": "Exceptional project delivery"}
+            ]
+          }
+        }
+      ],
+      "financial_data": {
+        "revenue": 1800000,
+        "expenses": 1300000,
+        "quarterly_results": [
+          {"quarter": "Q1", "revenue": 420000, "profit": 110000},
+          {"quarter": "Q2", "revenue": 460000, "profit": 135000},
+          {"quarter": "Q3", "revenue": 450000, "profit": 125000},
+          {"quarter": "Q4", "revenue": 470000, "profit": 130000}
+        ]
+      }
+    }
+  ],
+  "metadata": {
+    "total_businesses": 2,
+    "generated_date": "2025-09-25",
+    "data_version": "1.0",
+    "summary_statistics": {
+      "total_employees": 3,
+      "average_salary": 87333.33,
+      "categories": {
+        "technology": 1,
+        "energy": 1
+      },
+      "total_revenue": 4300000,
+      "total_profit": 1200000
+    },
+    "data_sources": [
+      {
+        "source": "HR_System",
+        "last_updated": "2025-09-24T10:30:00Z"
+      },
+      {
+        "source": "Financial_System",
+        "last_updated": "2025-09-25T08:15:00Z"
+      }
+    ]
+  }
+}
